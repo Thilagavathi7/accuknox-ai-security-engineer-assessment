@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="400">
+<rect width="100%" height="100%" fill="white"/>
+<text x="325" y="30" text-anchor="middle" font-size="22">Student Scores</text>
+<rect x="60" y="110.80000000000001" width="65" height="189.2" fill="steelblue"/>
+<text x="92" y="102.80000000000001" text-anchor="middle">86</text>
+<text x="92" y="325" text-anchor="middle">Asha</text>
+<rect x="175" y="141.6" width="65" height="158.4" fill="steelblue"/>
+<text x="207" y="133.6" text-anchor="middle">72</text>
+<text x="207" y="325" text-anchor="middle">Bala</text>
+<rect x="290" y="99.79999999999998" width="65" height="200.20000000000002" fill="steelblue"/>
+<text x="322" y="91.79999999999998" text-anchor="middle">91</text>
+<text x="322" y="325" text-anchor="middle">Charan</text>
+<rect x="405" y="128.4" width="65" height="171.6" fill="steelblue"/>
+<text x="437" y="120.4" text-anchor="middle">78</text>
+<text x="437" y="325" text-anchor="middle">Divya</text>
+<rect x="520" y="91.0" width="65" height="209.0" fill="steelblue"/>
+<text x="552" y="83.0" text-anchor="middle">95</text>
+<text x="552" y="325" text-anchor="middle">Ezhil</text>
+<text x="325" y="370" text-anchor="middle" font-size="16">Average: 84.40</text>
+</svg>
